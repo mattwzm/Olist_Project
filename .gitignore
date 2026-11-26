@@ -1,0 +1,7 @@
+.venv/
+.codex/
+.DS_Store
+__MACOSX/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
